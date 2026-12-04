@@ -59,6 +59,8 @@ function isAllowedBudgetType(
   );
 }
 
+export const dynamic = 'force-dynamic';
+
 export async function GET() {
   try {
     const jobs = await prisma.job.findMany({
@@ -68,7 +70,20 @@ export async function GET() {
       orderBy: {
         createdAt: 'desc',
       },
-      include: {
+      select: {
+        id: true,
+        title: true,
+        category: true,
+        description: true,
+        budgetType: true,
+        amount: true,
+        scheduledAt: true,
+        scheduleNote: true,
+        city: true,
+        state: true,
+        status: true,
+        createdAt: true,
+        updatedAt: true,
         hirer: {
           select: {
             id: true,

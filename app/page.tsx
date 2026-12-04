@@ -31,10 +31,8 @@ type Job = {
   amount: number;
   scheduledAt: string;
   scheduleNote: string | null;
-  address: string;
   city: string | null;
   state: string | null;
-  postalCode: string | null;
   status: string;
   createdAt: string;
   hirer: {
@@ -127,7 +125,7 @@ function formatSchedule(dateValue: string) {
 function getLocation(job: Job) {
   const location = [job.city, job.state].filter(Boolean).join(", ");
 
-  return location || job.address || "Location available after acceptance";
+  return location || "Location available after acceptance";
 }
 
 function Icon({

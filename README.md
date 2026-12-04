@@ -1,25 +1,31 @@
-# LaborLink — Full Next.js Starter
+# Labourie
 
-A production-lean starter for a local labor marketplace with **Next.js 14, Tailwind, NextAuth (Credentials demo), Prisma (Postgres), and Stripe**.
+Labourie is a two-sided marketplace for local jobs. Hirers post jobs and manage
+applications and bookings. Workers can register, create profiles, browse jobs,
+and apply for work.
 
-## Quick Start
-```bash
-npm install
-cp .env.example .env
-# Fill DATABASE_URL, NEXTAUTH_SECRET, and Stripe keys
-npx prisma generate
-npm run dev
-```
+## Local development
 
-## Features
-- Landing + Jobs + Post Job + Worker Profile pages
-- **Auth** (NextAuth credentials demo; switch to Email/OAuth later)
-- **Prisma schema** for Users/Jobs/Applications/Bookings/Reviews
-- **Stripe** PaymentIntent API route (hold then capture later)
-- Tailwind styling + simple components
+1. Install dependencies with `npm ci`.
+2. Set `DATABASE_URL` and `DIRECT_URL` to a development PostgreSQL database.
+3. Set `NEXTAUTH_URL` to `http://localhost:3000` and set a unique
+   `NEXTAUTH_SECRET`. See `.env.example` for the variable names.
+4. Run `npx prisma migrate deploy` to apply the checked-in migrations.
+5. Run `npm run dev`.
 
-## Next Steps
-- Add real sign-in (Email or OAuth) and a Prisma Adapter for NextAuth
-- Implement job creation & listing against the DB
-- Connect PaymentIntent creation on Accept, capture on Complete
-- Deploy to Vercel + Supabase/Neon (Postgres)
+## Netlify production
+
+Create a Netlify Database for this project. Netlify provides the runtime
+connection as `NETLIFY_DB_URL` and automatically applies the SQL files under
+`netlify/database/migrations`. Keep those files in sync with the Prisma
+migrations when adding a schema change.
+
+Set `NEXTAUTH_URL` to `https://labourieinusa.netlify.app` and set a
+production-only `NEXTAUTH_SECRET` directly in Netlify before deploying. Verify
+account creation, job posting, applications, and bookings after deployment.
+
+Public job listings show city and state. The booking page provides the job
+address to the participants.
+
+Online payments are unavailable. A complete integration needs a booking-bound
+checkout, verified payment events, and separate test-mode verification.

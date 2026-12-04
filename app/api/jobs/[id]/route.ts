@@ -31,7 +31,21 @@ export async function GET(
       where: {
         id: jobId,
       },
-      include: {
+      select: {
+        id: true,
+        hirerId: true,
+        title: true,
+        category: true,
+        description: true,
+        budgetType: true,
+        amount: true,
+        scheduledAt: true,
+        scheduleNote: true,
+        city: true,
+        state: true,
+        status: true,
+        createdAt: true,
+        updatedAt: true,
         hirer: {
           select: {
             id: true,

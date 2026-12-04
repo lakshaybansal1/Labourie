@@ -27,10 +27,8 @@ type Job = {
   amount: number;
   scheduledAt: string;
   scheduleNote: string | null;
-  address: string;
   city: string | null;
   state: string | null;
-  postalCode: string | null;
   status: string;
   createdAt: string;
   hirer: {
@@ -114,7 +112,7 @@ function getLocation(job: Job) {
     return locationParts.join(', ');
   }
 
-  return job.address;
+  return 'Location shared after booking';
 }
 
 function getInitials(name: string) {
@@ -349,7 +347,6 @@ export default function JobsPage() {
         job.title,
         job.description,
         job.category,
-        job.address,
         job.city,
         job.state,
         job.hirer.name,
