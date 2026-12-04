@@ -89,7 +89,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center gap-4 md:justify-end">
               <Link href={session?.user ? dashboard : "/signup"} className={primary}>{session?.user ? "Open dashboard" : "Create an account"}</Link>
-              <Link href="/jobs" className="font-semibold text-slate-900 underline">View available jobs</Link>
+              <Link href="/workers" className="font-semibold text-slate-900 underline">Explore the worker app</Link>
             </div>
           </div>
         </section>
