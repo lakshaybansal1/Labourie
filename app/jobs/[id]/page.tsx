@@ -294,7 +294,7 @@ export default function JobDetailsPage() {
             </div>
 
             <span className="text-lg font-bold tracking-tight">
-              LaborLink
+              CarryLocal
             </span>
           </Link>
 
@@ -477,7 +477,7 @@ export default function JobDetailsPage() {
                   </p>
 
                   <p className="mt-0.5 text-xs text-gray-500">
-                    LaborLink member
+                    CarryLocal member
                   </p>
                 </div>
               </div>

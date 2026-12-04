@@ -3,23 +3,12 @@ import type { Metadata } from "next";
 import React from "react";
 import { Providers } from "./providers";
 
+const description = "Find or post local moving, lifting, and loading jobs in Albany, New York.";
+
 export const metadata: Metadata = {
-  title: {
-    default: "LaborLink",
-    template: "%s | LaborLink",
-  },
-  description:
-    "Hire reliable local workers for moving, cleaning, landscaping, handyman jobs, and more.",
-  keywords: [
-    "LaborLink",
-    "Local Labor",
-    "Handyman",
-    "Moving Help",
-    "Cleaning",
-    "Workers",
-    "Gig Jobs",
-  ],
-  metadataBase: new URL("https://laborlink.com"),
+  title: { default: "CarryLocal | Albany moving help", template: "%s | CarryLocal" },
+  description,
+  openGraph: { title: "CarryLocal | Albany moving help", description, type: "website" },
 };
 
 export default function RootLayout({

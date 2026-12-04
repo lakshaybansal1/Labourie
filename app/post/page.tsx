@@ -227,11 +227,11 @@ export default function PostPage() {
             href="/"
             className="mb-4 inline-flex text-sm font-medium text-gray-600 transition hover:text-black"
           >
-            ← Back to LaborLink
+            ← Back to CarryLocal
           </Link>
 
           <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-500">
-            LaborLink
+            CarryLocal
           </p>
 
           <h1 className="text-3xl font-bold text-gray-900">Post a job</h1>

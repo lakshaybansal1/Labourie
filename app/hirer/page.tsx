@@ -344,7 +344,7 @@ export default function HirerPage() {
               LL
             </div>
 
-            <span className="text-lg font-bold">LaborLink</span>
+            <span className="text-lg font-bold">CarryLocal</span>
           </Link>
 
           <Link

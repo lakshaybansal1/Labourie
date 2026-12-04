@@ -54,7 +54,7 @@ function SignInForm() {
             LL
           </div>
 
-          <span className="text-xl font-bold">LaborLink</span>
+          <span className="text-xl font-bold">CarryLocal</span>
         </Link>
 
         <div className="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">

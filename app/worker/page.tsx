@@ -209,7 +209,7 @@ setTimeout(() => {
             href="/"
             className="mb-4 inline-flex text-sm font-medium text-gray-600 transition hover:text-black"
           >
-            ← Back to LaborLink
+            ← Back to CarryLocal
           </Link>
 
           <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gray-500">

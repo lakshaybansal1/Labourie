@@ -109,7 +109,7 @@ export default function SignUpPage() {
             LL
           </div>
 
-          <span className="text-xl font-bold">LaborLink</span>
+          <span className="text-xl font-bold">CarryLocal</span>
         </Link>
 
         <div className="rounded-3xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
@@ -119,7 +119,7 @@ export default function SignUpPage() {
             </h1>
 
             <p className="mt-2 text-sm leading-6 text-gray-600">
-              Choose how you plan to use LaborLink.
+              Choose how you plan to use CarryLocal.
             </p>
           </div>
 

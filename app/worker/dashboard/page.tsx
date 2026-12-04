@@ -287,7 +287,7 @@ export default function WorkerDashboardPage() {
             </div>
 
             <span className="text-lg font-bold tracking-tight">
-              LaborLink
+              CarryLocal
             </span>
           </Link>
 

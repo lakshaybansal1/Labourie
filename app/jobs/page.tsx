@@ -397,7 +397,7 @@ export default function JobsPage() {
             </div>
 
             <span className="text-lg font-bold tracking-tight">
-              LaborLink
+              CarryLocal
             </span>
           </Link>
 
