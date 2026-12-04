@@ -20,7 +20,7 @@ connection as `NETLIFY_DB_URL` and automatically applies the SQL files under
 `netlify/database/migrations`. Keep those files in sync with the Prisma
 migrations when adding a schema change.
 
-Set `NEXTAUTH_URL` to `https://labourieinusa.netlify.app` and set a
+Set `NEXTAUTH_URL` to the production site origin and set a
 production-only `NEXTAUTH_SECRET` directly in Netlify before deploying. Verify
 account creation, job posting, applications, and bookings after deployment.
 
